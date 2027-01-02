@@ -1,6 +1,6 @@
 # DS TUTOR — Smart DS Tutor
 
-**▶ Live site:** https://itxahmar.github.io/DS-TUTOR/
+**▶ Live site:** https://itxahmar.github.io/DS-TUTOR/ [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25895281.svg)](https://doi.org/10.5281/zenodo.25895281)
 
 An interactive Data Structures & Algorithms learning lab — visual labs, a 3D visualizer, a code Playground with step-by-step execution, games, assignments, a Smart Quiz system, and a Real-World Lab with five complete software systems (Hospital, Citizen Services, School ERP, Smart Traffic, Inventory & Business). Five premium themes (Liquid, White Glass, Dark Glass, Ocean Blue, Sunset Warm) switchable from the half-moon button at the top-right.
 
